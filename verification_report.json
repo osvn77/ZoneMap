@@ -1,0 +1,17 @@
+{
+  "status": "PARTIALLY_VERIFIED",
+  "scope": "Package structure, importable manuscript references, command interfaces and static checks. Public file coverage is recorded in public_data_audit.json.",
+  "checks": {
+    "clinical_cli": "PASS",
+    "expression_cli": "PASS",
+    "ruff": "PASS",
+    "mypy": "PASS",
+    "isort": "PASS",
+    "black": "PASS",
+    "container_build": "BLOCKED",
+    "mapping_targets": "PASS",
+    "source_scan": "PASS"
+  },
+  "clinical_cohort_analysis": "BLOCKED",
+  "reason": "Restricted study records and partner annotations are absent."
+}

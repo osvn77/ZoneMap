@@ -1,0 +1,372 @@
+{
+  "scope": "Manuscript locations and Python symbols in code/moving_zone. Empty implementation lists identify material outside the package.",
+  "claims": [
+    {
+      "id": "eligibility",
+      "location": "pp18–19,21 Table 1",
+      "claim": "Eligibility and descriptive cohort denominators",
+      "implementation": [
+        "cohorts.Screening",
+        "cohorts.baseline"
+      ]
+    },
+    {
+      "id": "pathology",
+      "location": "pp19–20",
+      "claim": "Twelve cores or whole mount. Grade at least 2 or grade 1 above 3 mm",
+      "implementation": [
+        "anatomy.reference_labels",
+        "records.pathology"
+      ]
+    },
+    {
+      "id": "imaging",
+      "location": "p20",
+      "claim": "T2, DWI1500, ADC and DCE. Target xyz spacing 0.5,0.5,3 mm. Coil correction and gland normalization",
+      "implementation": [
+        "anatomy.resample",
+        "anatomy.normalize",
+        "records.read_visit"
+      ]
+    },
+    {
+      "id": "propagation",
+      "location": "p20",
+      "claim": "Apply supplied deformable field from a reviewed baseline, keep supervision separate",
+      "implementation": [
+        "anatomy.propagate",
+        "records.read_visit"
+      ]
+    },
+    {
+      "id": "upstream",
+      "location": "p20",
+      "claim": "Original automatic segmentation, registration estimation and manual review unavailable",
+      "implementation": []
+    },
+    {
+      "id": "sector",
+      "location": "p20 Appendix A Eq 1",
+      "claim": "Twelve gland sectors and centroid membership",
+      "implementation": [
+        "anatomy.sector_centres",
+        "anatomy.compartments",
+        "anatomy.signed_mm"
+      ]
+    },
+    {
+      "id": "movement",
+      "location": "Table 2 Appendix A Eq 2",
+      "claim": "Occupied compartments, volume change, historical decision changes",
+      "implementation": [
+        "anatomy.occupied",
+        "cohorts.longitudinal"
+      ]
+    },
+    {
+      "id": "risk",
+      "location": "Appendix A A.1 Eq 3",
+      "claim": "Literal ratio over contracted and lesion-bearing initial subsets",
+      "implementation": [
+        "anatomy.contraction_series",
+        "anatomy.misattribution"
+      ]
+    },
+    {
+      "id": "gains",
+      "location": "Appendix A A.2 Eq 4",
+      "claim": "Compare a times change in m with change in a times one minus m",
+      "implementation": [
+        "anatomy.compare_gains"
+      ]
+    },
+    {
+      "id": "theorem",
+      "location": "Appendix A Theorem A.1 and A.3",
+      "claim": "Check assumptions separately from the strict Bayes deferral inequality",
+      "implementation": [
+        "anatomy.band_audit",
+        "anatomy.bayes_defer"
+      ]
+    },
+    {
+      "id": "encoder",
+      "location": "p20",
+      "claim": "Gland-masked volumetric window attention and sector aggregation",
+      "implementation": [
+        "windows.LocalAttention",
+        "windows.sector_pool"
+      ]
+    },
+    {
+      "id": "context",
+      "location": "p20",
+      "claim": "Eight prepended history tokens and bounded fields",
+      "implementation": [
+        "windows.VisitHistory",
+        "windows.Mapper"
+      ]
+    },
+    {
+      "id": "objective",
+      "location": "p21",
+      "claim": "Binary recurrence, two-class attribution and soft outline Dice",
+      "implementation": [
+        "objectives.supervision"
+      ]
+    },
+    {
+      "id": "update",
+      "location": "pp20–21",
+      "claim": "Optimize the combined objective with engineering optimizer choices",
+      "implementation": [
+        "fitting.update",
+        "fitting.train",
+        "fitting.restore"
+      ]
+    },
+    {
+      "id": "adaptation",
+      "location": "p21 S16",
+      "claim": "Single visit, 12 updates, about 0.4M adapter parameters plus normalization statistics",
+      "implementation": [
+        "adaptation.adapt",
+        "windows.Adapter",
+        "objectives.label_free"
+      ]
+    },
+    {
+      "id": "deferral",
+      "location": "p21",
+      "claim": "Within 3 mm and uncertainty above development percentile 90",
+      "implementation": [
+        "adaptation.attribution",
+        "operating.calibrate"
+      ]
+    },
+    {
+      "id": "splits",
+      "location": "p21 Tables 3–4",
+      "claim": "Patient grouping with site-stratified five folds, inner calibration, unseen sites excluded",
+      "implementation": [
+        "records.partition",
+        "crossfit.experiment",
+        "crossfit.pool"
+      ]
+    },
+    {
+      "id": "threshold",
+      "location": "p21",
+      "claim": "Temperature, maximize visit net benefit at 0.20 with PPV at least 0.40",
+      "implementation": [
+        "operating.temperature",
+        "operating.select"
+      ]
+    },
+    {
+      "id": "ablations",
+      "location": "Table 3 S5",
+      "claim": "No adaptation, no history, planar attention and U-shaped encoder alternatives",
+      "implementation": [
+        "windows.Mapper",
+        "adaptation.adapt"
+      ]
+    },
+    {
+      "id": "supervised",
+      "location": "p21 Table 3",
+      "claim": "Engineering comparator around 2.1 times parameters, requires 4200 partner sectors",
+      "implementation": [
+        "windows.Pyramid",
+        "fitting.train"
+      ]
+    },
+    {
+      "id": "foundation",
+      "location": "p20 S5",
+      "claim": "Frozen foundation comparator identity and weights unavailable",
+      "implementation": []
+    },
+    {
+      "id": "kinetics",
+      "location": "Table 3 p21",
+      "claim": "Clinical-only and consensus plus PSA density and velocity logistic comparator",
+      "implementation": [
+        "clinical.clinical_analysis",
+        "comparators.logistic"
+      ]
+    },
+    {
+      "id": "detection",
+      "location": "Table 3 pp24–25",
+      "claim": "Sector AUROC, Wilson rates, flags per visit and 2000 participant bootstrap draws",
+      "implementation": [
+        "statistics.auroc",
+        "statistics.wilson",
+        "statistics.clustered_auc",
+        "validation.report"
+      ]
+    },
+    {
+      "id": "attribution",
+      "location": "Table 4",
+      "claim": "Balanced sensitivity and specificity on evaluable positives. Paired differences on common calls",
+      "implementation": [
+        "statistics.clustered_side",
+        "crossfit.comparison"
+      ]
+    },
+    {
+      "id": "calibration",
+      "location": "S6 S14 p24",
+      "claim": "Ten-bin ECE and visit-level decision curves from 0.05 to 0.40",
+      "implementation": [
+        "statistics.ece",
+        "operating.decision_curve"
+      ]
+    },
+    {
+      "id": "subgroups",
+      "location": "S2–S4 S8 pp24–25",
+      "claim": "Site I squared, clinical and acquisition strata",
+      "implementation": [
+        "statistics.heterogeneity",
+        "crossfit.equity"
+      ]
+    },
+    {
+      "id": "silent",
+      "location": "Table 5 pp21–22",
+      "claim": "Coverage, latency, duplicate and novel flags, seven-day reviews",
+      "implementation": [
+        "pathway.coverage"
+      ]
+    },
+    {
+      "id": "pilot",
+      "location": "Table 6 S9 S15",
+      "claim": "Biopsy decision attribution, workload, missed cases, harms, no pilot discrimination",
+      "implementation": [
+        "pathway.impact",
+        "readers.workload"
+      ]
+    },
+    {
+      "id": "readers",
+      "location": "S12 S17 pp22–23",
+      "claim": "Paired study, adjudication, agreement and overrides",
+      "implementation": [
+        "readers.analyze_panel",
+        "readers.adjudicate",
+        "statistics.kappa"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "location": "p23",
+      "claim": "External 0.85 and 0.80 floors, decline at most 0.05, MCID 0.035",
+      "implementation": [
+        "operating.portfolio",
+        "operating.clinical_difference"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "location": "p23",
+      "claim": "Retrospective weekly and quarterly summaries for 200 latest biopsies",
+      "implementation": [
+        "stability.weekly",
+        "stability.quarterly"
+      ]
+    },
+    {
+      "id": "repeats",
+      "location": "p24",
+      "claim": "Repeat scans within 30 days, ICC and side agreement",
+      "implementation": [
+        "stability.stability"
+      ]
+    },
+    {
+      "id": "stress",
+      "location": "p11 S18",
+      "claim": "Prior and scanner reweighting with supplied paired segmentation and interval perturbations",
+      "implementation": [
+        "sensitivity.stress"
+      ]
+    },
+    {
+      "id": "budget",
+      "location": "p24 S19",
+      "claim": "Compare 8,12,20 updates at fixed calibration",
+      "implementation": [
+        "sensitivity.budget_sweep"
+      ]
+    },
+    {
+      "id": "missing",
+      "location": "p21 S13",
+      "claim": "Flag missing sequences without imputation",
+      "implementation": [
+        "records.screen",
+        "intake.inspect_dataset"
+      ]
+    },
+    {
+      "id": "rim",
+      "location": "p24",
+      "claim": "Mean negative boundary probability",
+      "implementation": [
+        "sensitivity.rim_signature"
+      ]
+    },
+    {
+      "id": "biology",
+      "location": "pp23–24 S10",
+      "claim": "Wet-lab study, exact published sample lists and cross-line correlation unavailable",
+      "implementation": []
+    },
+    {
+      "id": "supplement",
+      "location": "p26 S1–S19",
+      "claim": "Supplement files unavailable, including S1, S7, S11 and full S16 configuration",
+      "implementation": []
+    },
+    {
+      "id": "clinical_results",
+      "location": "Tables 1–6",
+      "claim": "Participant-level results, reader records, original folds and prospective outcomes unavailable",
+      "implementation": []
+    },
+    {
+      "id": "verification_subset",
+      "location": "Table 1, Table 5 and pp19–22",
+      "claim": "Count unverified visits outside the sector reference denominator",
+      "implementation": [
+        "records.has_reference",
+        "records.screen",
+        "intake.Inventory"
+      ]
+    },
+    {
+      "id": "public_expression",
+      "location": "pp11,24–25",
+      "claim": "Primary TCGA-PRAD specimens paired to gene-level copy number and GTEx v8 prostate samples joined by column identifier",
+      "implementation": [
+        "expression.metadata",
+        "expression.star",
+        "expression.prostate",
+        "expression.gtex",
+        "expression.audit"
+      ]
+    },
+    {
+      "id": "expression_summary",
+      "location": "pp11,24",
+      "claim": "Exploratory panel summary only. Score and scaling are engineering defaults.",
+      "implementation": [
+        "expression.compare"
+      ]
+    }
+  ]
+}

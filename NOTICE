@@ -1,0 +1,3 @@
+The study description and Appendix A originate in the supplied manuscript, Mapping intraprostatic recurrence after focal therapy: test-time-adapted multimodal language modeling. Rights in that manuscript remain with its holders. No publication license or permission to redistribute clinical material is inferred. No external source code, model weights, participant records, figures or data archives are bundled.
+
+External packages remain subject to their respective notices. PyTorch, NumPy, SciPy and Black retain their upstream copyright and license terms. OmegaConf, Ruff, isort and mypy retain theirs. Consult the license files installed with each distribution. GDC and GTEx usage terms apply separately. No license is granted here on behalf of any third party.

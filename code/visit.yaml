@@ -1,0 +1,20 @@
+engineering:
+  seed: 311
+  epochs: 10
+  batch: 1
+  lr: 0.0003
+  weight_decay: 0.01
+  adaptation_lr: 0.0001
+  width: 128
+  heads: 4
+  depth: 2
+  window: [2,4,4]
+  variant: history
+  fold: 0
+  device: cpu
+  amp: false
+  registration_mm: 1.0
+  style_sd: 0.08
+  loss_weights: [1.0,1.0,1.0]
+protocol:
+  steps: 12

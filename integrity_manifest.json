@@ -1,0 +1,231 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "All files except this manifest",
+  "files": [
+    {
+      "path": "NOTICE",
+      "bytes": 765,
+      "sha256": "8d7e7ca52b752c9db9adabcb22eb7e569f1d95c25f7a96e8a6cff7ba90320108"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5709,
+      "sha256": "0423905b589ed3f12eb4e26a23a3172cab4146148d80b7bd5e126e96b663fbc0"
+    },
+    {
+      "path": "claim_to_code.json",
+      "bytes": 10560,
+      "sha256": "937f07d6416131890ffaefdfcc8255acf54a700490791b1614f55907a1e939b4"
+    },
+    {
+      "path": "code/.pre-commit-config.yaml",
+      "bytes": 181,
+      "sha256": "35f82495690c8bf796761228d602294144264f5268b89a51ae51e99424201102"
+    },
+    {
+      "path": "code/Dockerfile",
+      "bytes": 259,
+      "sha256": "14284e9b1e4fbfd2a4cfea8a6de04bc027807fb81c6e25162cbb4b3eb5e7bda8"
+    },
+    {
+      "path": "code/environment.yml",
+      "bytes": 102,
+      "sha256": "495fe3fa70e2344e0f25194997acfcbc72589bf66248cd9dea0e9bb804df826e"
+    },
+    {
+      "path": "code/moving_zone/__init__.py",
+      "bytes": 160,
+      "sha256": "c3c4aafa4408a30db0c1c442f2f591e41ac2961d043c7103c54e7e99ebcca9f5"
+    },
+    {
+      "path": "code/moving_zone/__main__.py",
+      "bytes": 2233,
+      "sha256": "d8b7b03f23a2ab169ad242b5054d369474ee0f7cbc31ea105724edff58208a40"
+    },
+    {
+      "path": "code/moving_zone/adaptation.py",
+      "bytes": 3185,
+      "sha256": "cc94ec7227bd384bcd08d82068db11df952915ba291e60bb644a98237e25763c"
+    },
+    {
+      "path": "code/moving_zone/anatomy.py",
+      "bytes": 7928,
+      "sha256": "057fdde502f2f2c8d2677f272974482ee2ae6cb834b44f259f9f27d44e5be6b2"
+    },
+    {
+      "path": "code/moving_zone/clinical.py",
+      "bytes": 6062,
+      "sha256": "c3c5d8e41c5d9c14476b2c4f3b41b629265301ce1c6a7f45d9768fc063442ed4"
+    },
+    {
+      "path": "code/moving_zone/cohorts.py",
+      "bytes": 6078,
+      "sha256": "90f5a29ea5412544ce479358e848984cd67170e17774b5054662d27f7012e246"
+    },
+    {
+      "path": "code/moving_zone/comparators.py",
+      "bytes": 2733,
+      "sha256": "bcb7b48a4a1ff3755f4fb4df9f446931e0e35013041981783c8db71d4143a455"
+    },
+    {
+      "path": "code/moving_zone/crossfit.py",
+      "bytes": 7745,
+      "sha256": "ce813e054eb26e3bf6c824f83a1f5efcdbc8fa2077dc9884a470fecc08326eee"
+    },
+    {
+      "path": "code/moving_zone/expression.py",
+      "bytes": 8817,
+      "sha256": "fb40c0db0c081410163eaaf9be0a6f4608feb67fceaf75bbc2c4725a2172a776"
+    },
+    {
+      "path": "code/moving_zone/fitting.py",
+      "bytes": 7194,
+      "sha256": "e8bdc63cc75fdfc293f29ef1a14efe607523264e0fcd1079645d8bffbec42e0b"
+    },
+    {
+      "path": "code/moving_zone/intake.py",
+      "bytes": 9793,
+      "sha256": "ef9ecdbf9e2b2d9cbb564e6913d817a7232c70000df3b68d7698be0a26ba224f"
+    },
+    {
+      "path": "code/moving_zone/objectives.py",
+      "bytes": 1413,
+      "sha256": "8c34708c40a2388ca7ee856ce1b8ea6ae800645a53b8242e719853a6b5feb6f2"
+    },
+    {
+      "path": "code/moving_zone/operating.py",
+      "bytes": 4184,
+      "sha256": "cb2b7e06e83e96a9e441ebfe3d90da15c35495964211b776057bc50c4d054a52"
+    },
+    {
+      "path": "code/moving_zone/pathway.py",
+      "bytes": 7008,
+      "sha256": "505eebd7214ccf7d873724f753ec125552580f4661e78e7b8a09d1502f82904a"
+    },
+    {
+      "path": "code/moving_zone/readers.py",
+      "bytes": 7219,
+      "sha256": "8411701c314bdd709ae1d20cd31b3c3ec5734887abc35d8eb5d37d541312718a"
+    },
+    {
+      "path": "code/moving_zone/records.py",
+      "bytes": 9645,
+      "sha256": "24741cb056d504fa62a436c580c280d6b20243fdf720e3497e8cb3f90535504a"
+    },
+    {
+      "path": "code/moving_zone/sensitivity.py",
+      "bytes": 6363,
+      "sha256": "f6591d440cf3a994c59a6aba7773c0969953a7abe696621f31c9519a3145df36"
+    },
+    {
+      "path": "code/moving_zone/stability.py",
+      "bytes": 5673,
+      "sha256": "0d37175df2cc9f79c7bc557286d606a003f41739a97d17634846afc76c3d597e"
+    },
+    {
+      "path": "code/moving_zone/statistics.py",
+      "bytes": 7340,
+      "sha256": "3c5aaa9366286f33bc045728cdebf7cf518a982dd01599aa32a066b935a641ff"
+    },
+    {
+      "path": "code/moving_zone/validation.py",
+      "bytes": 7491,
+      "sha256": "166923117a33cae0c8c6289fb412acfe7c575d578e5624033401a6e4eef2d283"
+    },
+    {
+      "path": "code/moving_zone/windows.py",
+      "bytes": 8083,
+      "sha256": "a169b88ba53f9722c3300adb1646ab830259b22efa568ff05785abde8a4655a1"
+    },
+    {
+      "path": "code/pyproject.toml",
+      "bytes": 151,
+      "sha256": "d8a04b6e41d163896fdd026956a32e0bacdca4734d1c55595dd4fa8381318d25"
+    },
+    {
+      "path": "code/requirements-checks.txt",
+      "bytes": 73,
+      "sha256": "3053f846420511b5c8ed5450ee5b4e0639b72ba1ece5de9ef78a66bb335c5477"
+    },
+    {
+      "path": "code/requirements.txt",
+      "bytes": 58,
+      "sha256": "90de8fa09999dfdd39b0656ceec805fe043102c7dbf73e588171469c0708531c"
+    },
+    {
+      "path": "code/verify.py",
+      "bytes": 10198,
+      "sha256": "b86fc45af6ebfa650bcb122c26727ca5997853c7f0349094f0a9bd1ab970d2d8"
+    },
+    {
+      "path": "code/visit.yaml",
+      "bytes": 308,
+      "sha256": "09b723f120df1b49649cfd75730b428468d1c6a94a94bd162a316b23aaba93bd"
+    },
+    {
+      "path": "dataset_urls.txt",
+      "bytes": 290,
+      "sha256": "bb48b0ea8d6d85ee561dcb9ecb7da1a6640fa889de05e66f14a8ca7e9f715043"
+    },
+    {
+      "path": "public_data_audit.json",
+      "bytes": 900,
+      "sha256": "2ed21a87c037445cab87ee09533104408622d25eabed3c4a4429869e3f04f85e"
+    },
+    {
+      "path": "source_checks.json",
+      "bytes": 909,
+      "sha256": "d5387b637a7ac540d7e38ffd29fb54f54165967e92953589712fb29bb71c1562"
+    },
+    {
+      "path": "study.json",
+      "bytes": 856,
+      "sha256": "b3f67de11283f18671d51d75fe589c74f3558b77cd9fba8e52408378f39c0c16"
+    },
+    {
+      "path": "verification_report.json",
+      "bytes": 569,
+      "sha256": "d9d4c348564eed2d1638aef3dc179d18b71a293dd74c957d6d4122b591c3b968"
+    }
+  ],
+  "dataset_entries": [
+    {
+      "host": "api.gdc.cancer.gov",
+      "sha256": "3005bb30a9fec6cee80f2c8c66d9d2d0e9c935d7b5af08ca603ec28a107ffe66"
+    },
+    {
+      "host": "storage.googleapis.com",
+      "sha256": "4c4ffa6ddc180f40ca107964cce81e127fb02991f4c70f6699000f0bd63d78d1"
+    },
+    {
+      "host": "storage.googleapis.com",
+      "sha256": "4efb53cbe56f8290fcb3cbadf863239de4759ad9698dbacbe869ad02221dd032"
+    }
+  ],
+  "source_lines_with_names_numbers_or_strings": {
+    "code/moving_zone/__init__.py": 5,
+    "code/moving_zone/__main__.py": 47,
+    "code/moving_zone/adaptation.py": 75,
+    "code/moving_zone/anatomy.py": 178,
+    "code/moving_zone/clinical.py": 139,
+    "code/moving_zone/cohorts.py": 166,
+    "code/moving_zone/comparators.py": 61,
+    "code/moving_zone/crossfit.py": 180,
+    "code/moving_zone/expression.py": 209,
+    "code/moving_zone/fitting.py": 179,
+    "code/moving_zone/intake.py": 246,
+    "code/moving_zone/objectives.py": 29,
+    "code/moving_zone/operating.py": 100,
+    "code/moving_zone/pathway.py": 185,
+    "code/moving_zone/readers.py": 166,
+    "code/moving_zone/records.py": 239,
+    "code/moving_zone/sensitivity.py": 151,
+    "code/moving_zone/stability.py": 156,
+    "code/moving_zone/statistics.py": 194,
+    "code/moving_zone/validation.py": 174,
+    "code/moving_zone/windows.py": 184,
+    "code/verify.py": 228
+  },
+  "total": 3291,
+  "audit_findings": []
+}

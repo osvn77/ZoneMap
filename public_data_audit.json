@@ -1,0 +1,21 @@
+{
+  "primary_rna_specimens": 501,
+  "copy_number_specimens": 498,
+  "paired_specimens": 497,
+  "paired_participants": 493,
+  "participants_with_repeats": 4,
+  "ambiguous_rna": 0,
+  "verified_star_files": 1,
+  "gtex_annotated_prostate": 262,
+  "gtex_matched": 245,
+  "gtex_matrix_columns": 17382,
+  "comparison": "NOT_RUN",
+  "coverage": "Current open GDC file indexes and one complete STAR file verified by MD5. GTEx v8 sample annotations and GCT header from first 524288 compressed bytes only.",
+  "release_match": "NOT_RUN",
+  "input_sha256": {
+    "rna.json": "65e6610402404ae9939e92c3d18b85a12af55813c3a6e4e911de4f5840b99f03",
+    "cnv.json": "a3cd714a4340dbce4a1396e997d56774dd53a242a85332282f1f07d894bf20c5",
+    "samples.txt": "74f6ab4c34ed2648d708a0ae6e6dff324f6c86ea723ae7d1c37d76f5221148f0",
+    "gct_prefix_524288": "b1de0303f5f17640fdb39321d244b13d1aff6a4d4f47dbdd283f7ac6e944bbcb"
+  }
+}

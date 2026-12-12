@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: study-checks
+        name: Sector checks
+        language: system
+        entry: ruff check --no-cache .
+        pass_filenames: false

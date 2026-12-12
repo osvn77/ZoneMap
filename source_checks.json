@@ -1,0 +1,23 @@
+[
+  {
+    "host": "api.gdc.cancer.gov",
+    "resource": "TCGA-PRAD",
+    "method": "GET",
+    "evidence": "Successful JSON response with project_id TCGA-PRAD, primary_site Prostate gland, name Prostate Adenocarcinoma and state open",
+    "scope": "Project metadata only. No matched release subset verified."
+  },
+  {
+    "host": "storage.googleapis.com",
+    "resource": "GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_tpm.gct.gz",
+    "method": "HEAD and range GET",
+    "evidence": "HTTP 200, stored length 1625807147, adult-gtex bulk v8 gene TPM object",
+    "scope": "GCT 1.2 header read and columns joined to annotations. Full matrix not downloaded."
+  },
+  {
+    "host": "storage.googleapis.com",
+    "resource": "GTEx_Analysis_v8_Annotations_SampleAttributesDS.txt",
+    "method": "GET",
+    "evidence": "Read sample IDs and SMTSD tissue annotations",
+    "scope": "GTEx v8 sample metadata only"
+  }
+]

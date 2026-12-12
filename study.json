@@ -1,0 +1,33 @@
+{
+  "title": "Mapping intraprostatic recurrence after focal therapy: test-time-adapted multimodal language modeling",
+  "domain": "longitudinal prostate mpMRI and sector attribution",
+  "cohorts": [
+    [
+      "development and external",
+      "2016-2025",
+      "restricted agreements"
+    ],
+    [
+      "silent and pilot",
+      "2026",
+      "restricted agreements"
+    ],
+    [
+      "partner sectors",
+      "version unspecified",
+      "permission unknown"
+    ],
+    [
+      "TCGA-PRAD",
+      "August 2026 per manuscript",
+      "GDC data-use terms"
+    ],
+    [
+      "GTEx prostate",
+      "v8",
+      "GTEx open-access policy"
+    ]
+  ],
+  "methods": "p21 five site-stratified folds, 12 updates per visit, about 400000 adapter weights. p24 sweep 8/12/20. Training schedule unavailable.",
+  "sources": "Manuscript pp. 19–25 and Appendix A"
+}
